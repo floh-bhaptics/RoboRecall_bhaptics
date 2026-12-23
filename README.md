@@ -10,8 +10,7 @@ bHaptics support for **Robo Recall** (PC VR, Oculus store version).
    `epic-games-odin\RoboRecall\Binaries\Win64`.
 3. Start the bHaptics Player, then the game. One heartbeat tells you that the mod is connected.
 
-You don't need an Epic account, the Epic launcher or the Mod Kit, and you don't have to activate anything in the game's
-mod menu.
+**Attention**: The game will often load new levels on the wrong floor height. This has nothing to do with the mod, it's just a really old game. Just reset your play space area (for example, on Quest, long-press the "Meta" button on the right controller) and you will be fine.
 
 ## Settings
 
