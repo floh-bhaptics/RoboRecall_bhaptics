@@ -1,0 +1,25 @@
+{
+	"FileVersion": 3,
+	"Version": 2,
+	"VersionName": "0.2.0",
+	"FriendlyName": "bHaptics support",
+	"Description": "bHaptics haptic feedback for Robo Recall",
+	"Category": "Other",
+	"CreatedBy": "Florian Fahrenberger",
+	"CreatedByURL": "https://github.com/floh-bhaptics",
+	"DocsURL": "https://github.com/floh-bhaptics/RoboRecall_bhaptics",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": false,
+	"IsBetaVersion": false,
+	"IsMod": true,
+	"Installed": false,
+	"RequiresBuildPlatform": false,
+	"Modules": [
+		{
+			"Name": "RoboRecall_bhaptics",
+			"Type": "RuntimeNoCommandlet",
+			"LoadingPhase": "Default"
+		}
+	]
+}

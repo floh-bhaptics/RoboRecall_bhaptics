@@ -1,0 +1,3 @@
+// The engine only loads a module whose resource 191 names its own compatible changelist: the same number as in
+// plugin\RoboRecall-Win64-Shipping.modules.
+191 RCDATA { "3313651\0" }

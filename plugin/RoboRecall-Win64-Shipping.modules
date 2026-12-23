@@ -1,0 +1,9 @@
+{
+	"Changelist" : 3339454,
+	"CompatibleChangelist" : 3313651,
+	"BuildId" : "",
+	"Modules" : 
+	{
+		"RoboRecall_bhaptics" : "RoboRecall-RoboRecall_bhaptics-Win64-Shipping.dll"
+	}
+}
