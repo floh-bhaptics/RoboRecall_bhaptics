@@ -12,6 +12,12 @@ bHaptics support for **Robo Recall** (PC VR, Oculus store version).
 
 **Attention**: The game will often load new levels on the wrong floor height. This has nothing to do with the mod, it's just a really old game. Just reset your play space area (for example, on Quest, long-press the "Meta" button on the right controller) and you will be fine.
 
+**The game crashes on a newer Intel CPU (10th generation or later)?** That is a [known bug](https://www.intel.com/content/www/us/en/developer/articles/troubleshooting/openssl-sha-crash-bug-requires-application-update.html) in many older Unreal games, also without the mod. To fix it, open the Command Prompt as administrator, run this line and restart your PC:
+
+```
+setx /M OPENSSL_ia32cap ":~0x20000000"
+```
+
 ## Settings
 
 `epic-games-odin\RoboRecall\Plugins\RoboRecall_bhaptics\Binaries\Win64\RoboRecall_bhaptics.ini` lets you change the
